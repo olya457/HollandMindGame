@@ -1,4 +1,4 @@
-package com.hollandmindgame
+package com.holland.mind.game
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

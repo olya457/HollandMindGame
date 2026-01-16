@@ -1,4 +1,4 @@
-package com.hollandmindgame
+package com.holland.mind.game
 
 import android.app.Application
 import com.facebook.react.PackageList
