@@ -57,7 +57,7 @@ export default function OnboardingScreen({ navigation }: Props) {
       {
         title: 'Think Beyond the Obvious',
         desc:
-          'HolIandGamec: Mind Time challenges you with short questions about the Netherlands, combining knowledge and logic in a calm, thoughtful way.',
+          'Holland Mind Game challenges you with short questions about the Netherlands, combining knowledge and logic in a calm, thoughtful way.',
         image: OB1,
         button: 'Next',
       },
